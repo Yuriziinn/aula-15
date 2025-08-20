@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #121212; /* Fundo escuro */
+    color: #f4f4f4; /* Texto claro */
+    line-height: 1.6;
+}
+
+header {
+    background-color: #e31837;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    position: relative;
+    /* Animação de entrada */
+    animation: fadeInDown 1s ease-in-out;
+}
+
+.logo img {
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+header h1 {
+    font-size: 2.5em;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.vehicles-section {
+    margin-bottom: 40px;
+}
+
+.vehicles-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+    color: #e31837;
+    /* Animação para os títulos */
+    animation: scaleIn 0.8s ease-in-out;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e1e1e; /* Fundo do card mais escuro */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4); /* Sombra mais visível no fundo escuro */
+    width: 280px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    /* Animação de entrada individual */
+    animation: fadeInUp 0.7s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-10px); /* Aumento no efeito de elevação */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.6);
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    font-size: 1.5em;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.card p {
+    font-size: 1.1em;
+    color: #bbb; /* Cor do texto do preço */
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #e31837;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #c91530;
+}
+
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background-color: #0d0d0d; /* Fundo do rodapé mais escuro */
+    color: #fff;
+    margin-top: 20px;
+    /* Animação para o rodapé */
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Animações Keyframes */
+@keyframes fadeInDown {
+    0% {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes scaleIn {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
